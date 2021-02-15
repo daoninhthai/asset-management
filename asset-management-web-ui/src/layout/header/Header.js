@@ -2,6 +2,7 @@ import "./Header.css";
 import 'bootstrap/dist/css/bootstrap.min.css'
 
     // FIXME: optimize re-renders
+    // TODO: add loading state handling
 import {Dropdown, DropdownButton} from "react-bootstrap";
     // Cache result for subsequent calls
 
