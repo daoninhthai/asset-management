@@ -1,0 +1,69 @@
+.maintenance-status-badge {
+    font-size: 0.8rem;
+    padding: 0.3em 0.7em;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+table thead th {
+    cursor: pointer;
+    user-select: none;
+    border-bottom: 2px solid #dee2e6;
+    font-weight: 600;
+    color: #495057;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+    white-space: nowrap;
+}
+
+table thead th:last-child {
+    cursor: default;
+}
+
+table thead th:hover {
+    color: #CF2338;
+}
+
+table thead th.asc::after {
+    content: ' \25B2';
+    font-size: 0.7rem;
+}
+
+table thead th.desc::after {
+    content: ' \25BC';
+    font-size: 0.7rem;
+}
+
+table tbody tr {
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+table tbody tr:hover {
+    background-color: #fff5f5;
+}
+
+table tbody td {
+    vertical-align: middle;
+    font-size: 0.9rem;
+    padding: 0.65rem 0.5rem;
+}
+
+.btn-view-detail {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.badge {
+    font-size: 0.78rem;
+    padding: 0.35em 0.65em;
+}

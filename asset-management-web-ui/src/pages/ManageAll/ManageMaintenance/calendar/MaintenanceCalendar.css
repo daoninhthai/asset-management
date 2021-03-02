@@ -1,0 +1,137 @@
+.calendar-container {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.calendar-month-title {
+    margin: 0;
+    font-weight: 600;
+    color: #333;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 1px;
+    background: #e9ecef;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.calendar-day-header {
+    background: #CF2338;
+    color: #ffffff;
+    text-align: center;
+    padding: 0.6rem;
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+.calendar-day {
+    background: #ffffff;
+    min-height: 90px;
+    padding: 0.4rem;
+    cursor: default;
+    transition: background-color 0.15s ease;
+}
+
+.calendar-day-empty {
+    background: #f8f9fa;
+}
+
+.calendar-day-has-items {
+    cursor: pointer;
+}
+
+.calendar-day-has-items:hover {
+    background: #fff5f5;
+}
+
+.calendar-day-today {
+    background: #fff3cd;
+}
+
+.calendar-day-today .calendar-day-number {
+    background: #CF2338;
+    color: #ffffff;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.calendar-day-number {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #333;
+    display: inline-block;
+    margin-bottom: 0.2rem;
+}
+
+.calendar-day-items {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.calendar-event {
+    font-size: 0.7rem;
+    padding: 1px 4px;
+    border-radius: 2px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.calendar-more {
+    font-size: 0.68rem;
+    color: #999;
+    text-align: center;
+}
+
+.calendar-legend {
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #f0f0f0;
+    justify-content: center;
+}
+
+.calendar-legend-item {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.8rem;
+    color: #666;
+}
+
+.calendar-legend-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.calendar-modal-item {
+    padding: 0.75rem;
+    margin-bottom: 0.5rem;
+    background: #fafafa;
+    border-radius: 0 6px 6px 0;
+}
+
+.calendar-modal-item:last-child {
+    margin-bottom: 0;
+}

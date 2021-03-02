@@ -1,0 +1,47 @@
+.create-maintenance-form {
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.create-maintenance-form .form-label {
+    font-weight: 600;
+    color: #333;
+    font-size: 0.9rem;
+}
+
+.form-label-required::after {
+    content: ' *';
+    color: #CF2338;
+}
+
+.create-maintenance-form .form-control:focus {
+    border-color: #CF2338;
+    box-shadow: 0 0 0 0.2rem rgba(207, 35, 56, 0.15);
+}
+
+.create-maintenance-form .btn-danger {
+    background-color: #CF2338;
+    border-color: #CF2338;
+    min-width: 100px;
+}
+
+.create-maintenance-form .btn-danger:hover {
+    background-color: #a01c2b;
+    border-color: #a01c2b;
+}
+
+.create-maintenance-form .btn-danger:disabled {
+    background-color: #e68a93;
+    border-color: #e68a93;
+}
+
+.create-maintenance-form textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.create-maintenance-form select {
+    cursor: pointer;
+}

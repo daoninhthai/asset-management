@@ -1,0 +1,107 @@
+.audit-log-table thead th {
+    cursor: pointer;
+    user-select: none;
+    border-bottom: 2px solid #dee2e6;
+    font-weight: 600;
+    color: #495057;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+    white-space: nowrap;
+}
+
+.audit-log-table thead th:hover {
+    color: #CF2338;
+}
+
+.audit-log-table thead th.asc::after {
+    content: ' \25B2';
+    font-size: 0.65rem;
+}
+
+.audit-log-table thead th.desc::after {
+    content: ' \25BC';
+    font-size: 0.65rem;
+}
+
+.audit-log-table tbody tr {
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.audit-log-table tbody tr:hover {
+    background-color: #fff5f5;
+}
+
+.audit-log-table tbody td {
+    vertical-align: middle;
+    font-size: 0.85rem;
+    padding: 0.55rem 0.5rem;
+}
+
+.audit-timestamp {
+    white-space: nowrap;
+    color: #666;
+    font-size: 0.82rem;
+}
+
+.audit-entity-badge {
+    background: #e9ecef;
+    padding: 0.2em 0.6em;
+    border-radius: 4px;
+    font-size: 0.78rem;
+    font-weight: 500;
+    color: #495057;
+}
+
+.audit-description {
+    max-width: 300px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.fw-500 {
+    font-weight: 500;
+}
+
+.btn-view-detail {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.audit-detail-diff {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.audit-detail-diff-panel {
+    background: #f8f9fa;
+    border-radius: 8px;
+    padding: 1rem;
+    overflow-x: auto;
+}
+
+.audit-detail-diff-panel h6 {
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+    color: #555;
+}
+
+.audit-detail-diff-panel pre {
+    font-size: 0.8rem;
+    margin: 0;
+    white-space: pre-wrap;
+    word-break: break-all;
+}

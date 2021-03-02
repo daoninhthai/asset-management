@@ -1,0 +1,175 @@
+body.dark-mode {
+    /* Primary colors - slightly adjusted for dark backgrounds */
+    --primary: #e85a6a;
+    --primary-dark: #CF2338;
+    --primary-light: #f08a95;
+    --primary-lighter: #3d1520;
+
+    /* Neutral - inverted for dark theme */
+    --bg-primary: #1a1a2e;
+    --bg-secondary: #16213e;
+    --bg-tertiary: #0f3460;
+    --text-primary: #e8e8f0;
+    --text-secondary: #a0a8b8;
+    --text-muted: #6b7280;
+    --border-color: #2d3548;
+    --border-light: #252d3d;
+
+    /* Status colors - adjusted for dark bg readability */
+    --success: #2ecc71;
+    --success-bg: #1a3329;
+    --warning: #f5b041;
+    --warning-bg: #3d3019;
+    --danger: #e74c3c;
+    --danger-bg: #3d1a1a;
+    --info: #5dade2;
+    --info-bg: #1a2d3d;
+
+    /* Shadows - more pronounced on dark */
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.5);
+    --shadow-xl: 0 12px 36px rgba(0, 0, 0, 0.6);
+}
+
+body.dark-mode {
+    background-color: #1a1a2e;
+    color: #e8e8f0;
+}
+
+/* Header override */
+body.dark-mode .main-header {
+    background-color: #16213e;
+    border-bottom: 1px solid #2d3548;
+}
+
+body.dark-mode .main-header p {
+    color: #e8e8f0;
+}
+
+/* Navbar override */
+body.dark-mode .navbar-container {
+    background-color: #16213e;
+}
+
+body.dark-mode .navbar-list {
+    background-color: #16213e;
+}
+
+body.dark-mode .navbar-list--item {
+    color: #a0a8b8;
+    border-color: #2d3548;
+}
+
+body.dark-mode .navbar-list--item:hover {
+    background-color: #e85a6a;
+    color: #ffffff;
+}
+
+body.dark-mode .custom-class {
+    background-color: #e85a6a;
+    color: #ffffff !important;
+}
+
+/* Table overrides */
+body.dark-mode .data-table {
+    background-color: #16213e;
+}
+
+body.dark-mode .data-table thead th {
+    background-color: #0f3460;
+    color: #e8e8f0;
+    border-color: #2d3548;
+}
+
+body.dark-mode .data-table tbody tr {
+    border-color: #2d3548;
+}
+
+body.dark-mode .data-table tbody tr:hover {
+    background-color: #1e2a45;
+}
+
+/* Card overrides */
+body.dark-mode .card {
+    background-color: #16213e;
+    border-color: #2d3548;
+}
+
+body.dark-mode .card-header {
+    border-color: #2d3548;
+}
+
+body.dark-mode .card-footer {
+    border-color: #2d3548;
+}
+
+/* Form overrides */
+body.dark-mode input,
+body.dark-mode select,
+body.dark-mode textarea {
+    background-color: #1a1a2e;
+    color: #e8e8f0;
+    border-color: #2d3548;
+}
+
+body.dark-mode input:focus,
+body.dark-mode select:focus,
+body.dark-mode textarea:focus {
+    border-color: #e85a6a;
+    box-shadow: 0 0 0 3px rgba(232, 90, 106, 0.15);
+}
+
+/* Dialog / modal overrides */
+body.dark-mode .confirm-dialog {
+    background-color: #16213e;
+    border: 1px solid #2d3548;
+}
+
+body.dark-mode .confirm-header {
+    border-color: #2d3548;
+}
+
+body.dark-mode .confirm-message {
+    color: #a0a8b8;
+}
+
+/* Search overrides */
+body.dark-mode .search-input {
+    background-color: #1a1a2e;
+    color: #e8e8f0;
+    border-color: #2d3548;
+}
+
+body.dark-mode .search-suggestions {
+    background-color: #16213e;
+    border-color: #2d3548;
+}
+
+body.dark-mode .search-suggestion-item:hover {
+    background-color: #1e2a45;
+}
+
+/* Pagination overrides */
+body.dark-mode .pagination li a {
+    color: #e85a6a;
+}
+
+/* Scrollbar styling for dark mode */
+body.dark-mode ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+body.dark-mode ::-webkit-scrollbar-track {
+    background: #1a1a2e;
+}
+
+body.dark-mode ::-webkit-scrollbar-thumb {
+    background: #2d3548;
+    border-radius: 4px;
+}
+
+body.dark-mode ::-webkit-scrollbar-thumb:hover {
+    background: #3d4a60;
+}

@@ -1,0 +1,27 @@
+package com.nashtech.assetmanagementwebservice.service;
+
+import com.nashtech.assetmanagementwebservice.model.dto.MaintenanceDTO;
+import com.nashtech.assetmanagementwebservice.model.request.CreateMaintenanceRequest;
+import com.nashtech.assetmanagementwebservice.model.request.UpdateMaintenanceRequest;
+
+import java.time.LocalDate;
+import java.util.List;
+
+public interface MaintenanceService {
+
+    List<MaintenanceDTO> getAll();
+
+    MaintenanceDTO getById(Long id);
+
+    List<MaintenanceDTO> getByAssetId(int assetId);
+
+    List<MaintenanceDTO> getByStatus(String status);
+
+    List<MaintenanceDTO> getByScheduledDateBetween(LocalDate startDate, LocalDate endDate);
+
+    MaintenanceDTO create(CreateMaintenanceRequest request);
+
+    MaintenanceDTO update(Long id, UpdateMaintenanceRequest request);
+
+    void delete(Long id);
+}

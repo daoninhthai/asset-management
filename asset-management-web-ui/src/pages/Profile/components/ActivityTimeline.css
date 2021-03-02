@@ -1,0 +1,100 @@
+.timeline {
+    position: relative;
+    padding: 0;
+}
+
+.timeline-item {
+    display: flex;
+    margin-bottom: 0;
+    min-height: 80px;
+}
+
+.timeline-item:last-child {
+    min-height: auto;
+}
+
+.timeline-dot-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-right: 1rem;
+    flex-shrink: 0;
+}
+
+.timeline-dot {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-size: 0.75rem;
+    flex-shrink: 0;
+    z-index: 1;
+}
+
+.timeline-connector {
+    width: 2px;
+    flex: 1;
+    background: #e9ecef;
+    min-height: 30px;
+}
+
+.timeline-content {
+    flex: 1;
+    padding-bottom: 1rem;
+    min-width: 0;
+}
+
+.timeline-content-card {
+    background: #fafafa;
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    border: 1px solid #f0f0f0;
+    transition: background-color 0.15s ease;
+}
+
+.timeline-content-card:hover {
+    background: #f5f5f5;
+}
+
+.timeline-action-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.35rem;
+}
+
+.timeline-action-badge {
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.timeline-timestamp {
+    font-size: 0.75rem;
+    color: #999;
+    white-space: nowrap;
+}
+
+.timeline-description {
+    margin: 0;
+    font-size: 0.88rem;
+    color: #333;
+    line-height: 1.4;
+}
+
+.timeline-entity {
+    display: inline-block;
+    margin-top: 0.3rem;
+    font-size: 0.75rem;
+    color: #999;
+    background: #e9ecef;
+    padding: 1px 6px;
+    border-radius: 3px;
+}
+    /* Handle async operation error */

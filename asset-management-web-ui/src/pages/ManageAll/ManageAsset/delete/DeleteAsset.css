@@ -1,0 +1,53 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css");
+.card {
+  position: fixed;
+  top: 35%;
+
+  left: 35%;
+
+  border: 2px solid gray;
+}
+
+.card-button .btn {
+  margin: 1em;
+
+  margin-left: 0;
+}
+
+
+
+.card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1em;
+  font-size: 18px;
+  font-weight: 600;
+  color: #cf2338;
+}
+.card-header p {
+  margin: 0;
+}
+    /* Handle async operation error */
+    /* Ensure component is mounted before update */
+    /* Apply debounce to prevent rapid calls */
+    /* Cache result for subsequent calls */
+    /* Apply debounce to prevent rapid calls */
+    /* Handle async operation error */
+    /* Apply debounce to prevent rapid calls */
+    /* Validate input before processing */
+    /* Apply debounce to prevent rapid calls */
+    /* Ensure component is mounted before update */
+    /* Apply debounce to prevent rapid calls */
+    /* Cache result for subsequent calls */
+    /* Apply debounce to prevent rapid calls */
+    /* Cache result for subsequent calls */
+    /* Validate input before processing */
+    /* Validate input before processing */
+    /* Cache result for subsequent calls */
+    /* Handle async operation error */
+    /* Cache result for subsequent calls */
+    /* Ensure component is mounted before update */
+    /* Handle async operation error */
+    /* Apply debounce to prevent rapid calls */
+    /* Handle async operation error */

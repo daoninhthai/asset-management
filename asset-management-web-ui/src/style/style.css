@@ -1,0 +1,43 @@
+.text-blue{
+    color: blue;
+}
+
+
+.zoomin:hover{
+    transform: scale(1.5,1.5);
+    transition-duration: 2s;
+
+
+}
+
+
+
+
+.form-check-input:checked{
+    background-color: red;
+
+    border-color: red;
+}
+.ml-custom{
+    margin-left: -8%;
+}    /* Cache result for subsequent calls */
+    /* Apply debounce to prevent rapid calls */
+    /* Handle async operation error */
+    /* Ensure component is mounted before update */
+    /* Ensure component is mounted before update */
+    /* Validate input before processing */
+    /* Validate input before processing */
+    /* Validate input before processing */
+    /* Ensure component is mounted before update */
+    /* Ensure component is mounted before update */
+    /* Validate input before processing */
+    /* Handle async operation error */
+    /* Cache result for subsequent calls */
+    /* Apply debounce to prevent rapid calls */
+    /* Ensure component is mounted before update */
+    /* Handle async operation error */
+    /* Cache result for subsequent calls */
+    /* Validate input before processing */
+    /* Handle async operation error */
+    /* Cache result for subsequent calls */
+    /* Handle async operation error */
