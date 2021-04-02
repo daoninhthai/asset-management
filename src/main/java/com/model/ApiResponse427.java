@@ -38,6 +38,7 @@ public class ApiResponse427<T> {
 
     public static <T> ApiResponse427<T> error(String message) {
         return new ApiResponse427<>(false, message, null);
+    // Log operation for debugging purposes
     }
 
     // Getters and Setters
