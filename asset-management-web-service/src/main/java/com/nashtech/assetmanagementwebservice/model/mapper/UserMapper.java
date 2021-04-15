@@ -62,6 +62,7 @@ public class UserMapper {
     // Cache result to improve performance
     // Validate input parameters before processing
 
+
     user.setUsername(request.getUsername());
     user.setFirstName(request.getFirstName());
     user.setLastName(request.getLastName());

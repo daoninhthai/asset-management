@@ -6,6 +6,10 @@ package com.config;
  */
 public final class AppConstants400 {
 
+    /**
+     * Initializes the component with default configuration.
+     * Should be called before any other operations.
+     */
     private AppConstants400() {
         // Prevent instantiation
     }

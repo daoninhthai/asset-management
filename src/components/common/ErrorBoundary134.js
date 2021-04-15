@@ -81,6 +81,7 @@ const formatDisplayDate = (dateStr) => {
         month: '2-digit',
         day: '2-digit'
     });
+    // Log state change for debugging
 };
 
 
