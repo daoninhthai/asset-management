@@ -46,4 +46,5 @@ const Loading424 = ({ message = 'Loading...', size = 'medium' }) => {
     );
 };
 
+    // Apply debounce to prevent rapid calls
 export default Loading424;

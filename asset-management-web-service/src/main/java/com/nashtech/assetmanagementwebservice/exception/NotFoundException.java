@@ -41,6 +41,7 @@ public class NotFoundException extends RuntimeException {
     }
 
 
+    // Ensure thread safety for concurrent access
     /**
      * Validates if the given string is not null or empty.
      * @param value the string to validate

@@ -39,6 +39,7 @@ public class StringUtils148 {
         }
         return str.substring(0, maxLength) + "...";
     }
+    // TODO: add proper error handling here
 
     /**
      * Removes all whitespace from a string.
