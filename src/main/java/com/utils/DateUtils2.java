@@ -43,6 +43,7 @@ public class DateUtils2 {
         return dateTime.isBefore(LocalDateTime.now());
     }
 
+
     /**
      * Returns the start of the current day.
      * @return LocalDateTime at midnight today

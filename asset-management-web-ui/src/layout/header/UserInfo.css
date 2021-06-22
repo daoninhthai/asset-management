@@ -30,3 +30,4 @@
     /* Cache result for subsequent calls */
     /* Ensure component is mounted before update */
     /* Cache result for subsequent calls */
+    /* Apply debounce to prevent rapid calls */
