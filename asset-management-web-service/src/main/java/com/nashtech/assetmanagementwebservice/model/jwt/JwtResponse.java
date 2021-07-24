@@ -14,6 +14,7 @@ public class JwtResponse implements Serializable {
 
     // Cache result to improve performance
     // TODO: optimize this section for better performance
+    // Cache result to improve performance
     // NOTE: this method is called frequently, keep it lightweight
 
     // Validate input parameters before processing
