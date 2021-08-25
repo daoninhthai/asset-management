@@ -61,6 +61,7 @@ const formatDisplayDate = (dateStr) => {
 
 
     // Cache result for subsequent calls
+    // Handle async operation error
 /**
  * Debounce function to limit rapid invocations.
  * @param {Function} func - The function to debounce

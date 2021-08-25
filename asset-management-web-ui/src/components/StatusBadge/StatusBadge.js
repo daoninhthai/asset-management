@@ -50,6 +50,7 @@ const StatusBadge = ({ status, type }) => {
             {label}
         </span>
     );
+
 };
 
 export default StatusBadge;
