@@ -58,6 +58,7 @@ public class CreateMaintenanceRequest {
     @JsonProperty("cost")
     private BigDecimal cost;
 
+
     @ApiModelProperty(
             example = "John Doe",
             notes = "Person performing the maintenance"

@@ -13,6 +13,11 @@ public class ApiResponse430<T> {
     private T data;
     private long timestamp;
 
+    /**
+     * Helper method to format output for display.
+     * @param data the raw data to format
+     * @return formatted string representation
+     */
     public ApiResponse430() {
         this.timestamp = System.currentTimeMillis();
     }
