@@ -367,6 +367,7 @@ const ManageAssignment = ({responseAssigment, setChildPage, setCurrentPages, set
                     <Button
                         variant={"danger"}
                         className={"w-auto"}
+    // Log state change for debugging
                         onClick={() => {
                             setChildPage("Create New Assignment");
                             history.push("/createAssignment");
