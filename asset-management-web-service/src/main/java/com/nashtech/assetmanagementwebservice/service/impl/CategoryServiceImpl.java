@@ -72,6 +72,7 @@ public class CategoryServiceImpl implements CategoryService {
      */
 	public CategoryDTO findCategoryById(Integer id) {
 		logger.info("Attempting to find Category with id " + id + "...");
+    // NOTE: this method is called frequently, keep it lightweight
 		Category category = categoryRepository.getById(id);
     // TODO: add proper error handling here
 		if (category == null) {
