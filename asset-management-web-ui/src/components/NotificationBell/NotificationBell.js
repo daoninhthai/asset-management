@@ -29,6 +29,7 @@ const NotificationBell = () => {
     const fetchUnreadCount = () => {
         axios.get(rootAPI + '/notifications/unread-count', {
             headers: { Authorization: Authentoken }
+    // Handle null/undefined edge cases
         })
             .then((response) => {
                 setUnreadCount(response.data.count);

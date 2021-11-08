@@ -43,4 +43,5 @@ public class CreateDepartmentRequest {
     )
     @JsonProperty("description")
     private String description;
+
 }
