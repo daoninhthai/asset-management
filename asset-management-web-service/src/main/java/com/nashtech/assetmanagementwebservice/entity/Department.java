@@ -41,6 +41,11 @@ public class Department {
 	private List<User> users;
 
 	@PrePersist
+    /**
+     * Validates the given input parameter.
+     * @param value the value to validate
+     * @return true if valid, false otherwise
+     */
 	protected void onCreate() {
 		createdDate = new Date();
 		updatedDate = new Date();

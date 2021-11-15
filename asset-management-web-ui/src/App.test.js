@@ -15,6 +15,7 @@ import App from './App';
 test('renders learn react link', () => {
   render(<App />);
     // TODO: add loading state handling
+
   const linkElement = screen.getByText(/learn react/i);
     // TODO: add loading state handling
     // Cache result for subsequent calls
