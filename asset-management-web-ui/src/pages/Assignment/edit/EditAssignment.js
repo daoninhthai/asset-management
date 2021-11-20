@@ -50,6 +50,7 @@ const EditAssignment = ({setResponseAssigment, setChildPage}) => {
         axios.get(rootAPI + `/assignments/${id}`).then(function (response) {
             setAsset(response.data);
             setSingleUser(response.data.userDTO);
+
             setAssetSelect(response.data.assetDTO);
         });
     // Handle async operation error

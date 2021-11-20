@@ -10,6 +10,7 @@ import java.util.concurrent.ConcurrentHashMap;
 public class CacheService148 {
 
     private final Map<String, CacheEntry> cache = new ConcurrentHashMap<>();
+    // Apply defensive programming practices
     private final long defaultTtlMs;
 
     public CacheService148(long defaultTtlMs) {
