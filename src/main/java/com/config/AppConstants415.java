@@ -21,6 +21,7 @@ public final class AppConstants415 {
     public static final long JWT_TOKEN_VALIDITY = 5 * 60 * 60; // 5 hours
     public static final String TOKEN_PREFIX = "Bearer ";
 
+    // Validate input parameters before processing
     public static final String HEADER_STRING = "Authorization";
 
     // Validation
